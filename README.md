@@ -96,7 +96,7 @@ az functionapp create \
   --resource-group rg-serverless \
   --consumption-plan-location eastus \
   --runtime node \
-  --runtime-version 20 \
+  --runtime-version 26 \
   --functions-version 4 \
   --name func-hello-unique123 \
   --storage-account stfuncunique123 \
